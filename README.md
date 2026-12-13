@@ -1,8 +1,8 @@
 # Praktikum 11 - Autentikasi dan Manajemen Sesi PHP
 
-Nama  : (isi nama)
-NIM   : (isi NIM)
-Kelas : (isi kelas)
+Nama  : Syafira
+NIM   : 312510179
+Kelas : I253C
 Mata Kuliah : Pemrograman Web
 
 Project ini lanjutan dari Praktikum 10 (PHP OOP dan framework modular). Di praktikum ini saya menambahkan registrasi, login, logout, session, dan pembatasan akses berdasarkan role. Routing dan CRUD artikel tetap dipakai.
