@@ -84,31 +84,7 @@ Setelah itu logout lalu login lagi supaya role di session ikut berubah. Pilihan 
 | 11 | Route asal | 404 |
 | 12 | User biasa buka /admin/kelola | 403 |
 
-## Screenshot
 
-### Struktur direktori
-![Struktur](screenshots/1-struktur.png)
-
-### Registrasi
-![Registrasi](screenshots/2-registrasi.png)
-
-### Hash password di database
-![Hash](screenshots/3-hash.png)
-
-### Login
-![Login](screenshots/4-login.png)
-
-### Dashboard
-![Dashboard](screenshots/5-dashboard.png)
-
-### Logout
-![Logout](screenshots/6-logout.png)
-
-### Akses tanpa login
-![Tanpa login](screenshots/7-tanpa-login.png)
-
-### Pengujian role (403)
-![Role](screenshots/8-role.png)
 
 ## Kendala dan Solusi
 
